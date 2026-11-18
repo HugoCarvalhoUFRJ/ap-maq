@@ -67,7 +67,8 @@
             $\X\in\R^p$, e $p$ é o número de covariáveis;
             $\Dados=\{(\X_i,Y_i)\}_{i=1}^n$ é a amostra de treino, i.i.d. Em
             regressão, $r(\x)=\E[Y\mid\X=\x]$ é a função de regressão, e a perda é a
-            quadrática. Em classificação, $Y$ assume valores num conjunto finito
+            quadrática, com risco $\risco(g)=\E\big[(Y-g(\X))^2\big]$. Em
+            classificação, $Y$ assume valores num conjunto finito
             $\mathcal{C}$ de classes; no caso binário, $\mathcal{C}=\{0,1\}$, a
             classe $Y=1$ é a positiva e $\eta(\x)=\Prob(Y=1\mid\X=\x)$, e a perda é
             a 0--1, com risco $\risco(g)=\Prob\big(Y\ne g(\X)\big)$.}]{VR}{01 a 10}{Regressão e Classificação}{2 horas}{12,0 pontos}
