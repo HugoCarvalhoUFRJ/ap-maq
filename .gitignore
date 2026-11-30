@@ -24,3 +24,6 @@ __pycache__/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Trabalhos dos alunos e correções (nomes, matrículas e notas; o remote é público)
+/avaliacoes/trabalho-pratico-alunos-2026-2/
